@@ -1,4 +1,6 @@
 # Strategic Machine Scheduling and Resource Optimization
+Maintained by Meenakshi4124
+
 
 A full-stack decision-support system for CNC job-shop scheduling that integrates rule-based heuristics, genetic algorithms, cost and outsourcing analysis, and interactive visualization. The system helps production planners minimize tardiness and cost, simulate breakdowns, evaluate make-or-buy decisions, and experiment with capacity changes.
 
